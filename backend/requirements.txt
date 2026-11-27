@@ -1,0 +1,3 @@
+# TuitionEase backend dependencies
+Django
+psycopg2

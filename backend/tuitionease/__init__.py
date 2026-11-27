@@ -1,0 +1,1 @@
+# TuitionEase Django project package
